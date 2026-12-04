@@ -22,7 +22,7 @@ pipeline {
                 echo "Desplegando aplicacion de prueba"
                 sh '''
                     mkdir -p despliegue 
-                    cp hello.py /despliegue
+                    cp hello.py despliegue/
                     python3 despliegue/hello.py
                 '''
             }
