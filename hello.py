@@ -1,4 +1,6 @@
 def greetings():
-    return print('Hello world')
+    return "Hello world"
 
-greetings()
+
+if __name__ == "__main__":
+    print(greetings())

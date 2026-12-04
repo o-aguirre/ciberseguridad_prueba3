@@ -1,9 +1,9 @@
 import unittest
 from hello import greetings
 
-Class TestHello(unittest.TestCase):
+class TestHello(unittest.TestCase):
     def test_hello(self):
-        self.assertEqueal(
+        self.assertEqual(
             greetings(),
             "Hello world"
         )
