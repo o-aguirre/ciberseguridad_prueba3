@@ -19,8 +19,8 @@ pipeline {
       steps {
         echo 'ETAPA 3: ANALISIS ESTATICO'
         script {
-          def scannerHome = tool 'SonarScanner-DSO'
-          withSonarQubeEnv('SonarQube-DSO') {
+          def scannerHome = tool 'sonarqube-dso'
+          withSonarQubeEnv('sonarqube-dso') {
             sh """
               "${scannerHome}/bin/sonar-scanner"
             """
