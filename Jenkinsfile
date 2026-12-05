@@ -5,7 +5,7 @@ pipeline {
       steps {
         echo 'ETAPA 1: BUILD'
         echo 'Verificando el codigo fuente'
-        sh 'python3 -m py_compile hola.py app.py'
+        sh 'python3 -m py_compile hello.py app.py'
       }
     }
     stage('Test') {
