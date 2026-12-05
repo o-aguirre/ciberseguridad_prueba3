@@ -34,8 +34,8 @@ pipeline {
         echo 'Desplegando aplicacion de prueba'
         sh '''
           mkdir -p despliegue
-          cp hola.py despliegue/hola.py
-          python3 despliegue/hola.py
+          cp hello.py despliegue/hello.py
+          python3 despliegue/hello.py
         '''
       }
     }
